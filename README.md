@@ -6,12 +6,12 @@ over it.
 
 <p align="center"><img src="images/expanded-music.png" width="340" alt="Expanded island with music controls"></p>
 
-**[⬇ Download the latest version](https://github.com/chpatc/notchglow-releases/releases/latest)** · macOS 14 or later ·
+**[⬇ Download the latest version](https://github.com/ghostlure/notchglow-releases/releases/latest)** · macOS 14 or later ·
 English and German
 
 ## Install
 
-1. Download `Notchglow-x.y.z.dmg` from the [latest release](https://github.com/chpatc/notchglow-releases/releases/latest).
+1. Download `Notchglow-x.y.z.dmg` from the [latest release](https://github.com/ghostlure/notchglow-releases/releases/latest).
 2. Open it and drag **Notchglow** into **Applications**.
 3. Start Notchglow. It lives in the notch and in the menu bar (no Dock icon).
 

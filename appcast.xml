@@ -9,7 +9,7 @@
       <sparkle:shortVersionString>0.6.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul><li>Show or hide the island&#x27;s pages and change their order (Settings → Pages)</li><li>Notifications from any app: Settings → Notifications → Add App …</li><li>Open the island with ⌃⌥N; ←/→ switch pages, ↩/⌫ answer Claude permission prompts</li><li>Shelf: AirDrop and Share below the files</li><li>Report a Problem … in the menu</li><li>Without a built-in notch, the island stays on the main display</li></ul>]]></description>
-      <enclosure url="https://github.com/chpatc/notchglow-releases/releases/download/v0.6.0/Notchglow-0.6.0.dmg" sparkle:edSignature="pjVPE3APd5oNu4/x9coS1zkeQmZzqiLK9YIS5jMZ3lqQ7RhoyfX0WmD+cZr9PqqbQqRj/2qg2IK+Pm9TqHfiCw==" length="3270411" type="application/octet-stream"/>
+      <enclosure url="https://github.com/ghostlure/notchglow-releases/releases/download/v0.6.0/Notchglow-0.6.0.dmg" sparkle:edSignature="pjVPE3APd5oNu4/x9coS1zkeQmZzqiLK9YIS5jMZ3lqQ7RhoyfX0WmD+cZr9PqqbQqRj/2qg2IK+Pm9TqHfiCw==" length="3270411" type="application/octet-stream"/>
     </item>
     <item>
       <title>Version 0.5.0</title>
@@ -18,7 +18,7 @@
       <sparkle:shortVersionString>0.5.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul><li>Added system player support (all media sources)</li></ul>]]></description>
-      <enclosure url="https://github.com/chpatc/notchglow-releases/releases/download/v0.5.0/Notchglow-0.5.0.dmg" sparkle:edSignature="TA1DjJ7anmpI8afaOeo35BneXYuTW58/m6NmXaSvOjvLtTByBvY3XfsWdF4YQPt+NRavPKYtThC25entTJajCA==" length="3200208" type="application/octet-stream"/>
+      <enclosure url="https://github.com/ghostlure/notchglow-releases/releases/download/v0.5.0/Notchglow-0.5.0.dmg" sparkle:edSignature="TA1DjJ7anmpI8afaOeo35BneXYuTW58/m6NmXaSvOjvLtTByBvY3XfsWdF4YQPt+NRavPKYtThC25entTJajCA==" length="3200208" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
